@@ -16,4 +16,4 @@ When you choose the capture command, the extension sends the selected image to y
 
 ## Work with a portrait assistant
 
-The Portrait MCP developer preview lets an assistant explore styles, check a saved selfie and quote a portrait using your existing account. Outfit Capture is optional. The same MCP also serves [TeamShotsPro for team headshots](https://www.teamshotspro.com/). See the [Portrait MCP preview and tool reference](https://github.com/teamshotspro/mcp).
+The [Portreya MCP guide](https://portreya.github.io/integrations/mcp/) shows how a portrait assistant can explore styles, check a saved selfie and quote a portrait in your Portreya account. Outfit Capture is optional.
